@@ -1,7 +1,6 @@
 auto-save-list/
 elpa/
 eln-cache/
-etc/
 transient/
 var/
 custom.el
